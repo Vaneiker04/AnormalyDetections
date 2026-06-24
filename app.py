@@ -1,14 +1,4 @@
-"""
-Sistema de Detección de Anomalías y Priorización Continua
-Prueba de concepto — PedidosYa República Dominicana
-Business Case: Sr. Performance Analyst, Operations
-
-Esta app reproduce, sobre los mismos datos del business case, el motor de
-detección estadística descrito en la Propuesta de Mejora Continua: cada
-semana se compara la Inaccuracy Rate de cada partner contra el promedio de
-la red usando una prueba binomial de una cola, y se genera una lista
-priorizada automática.
-"""
+""
 
 import streamlit as st
 import pandas as pd
@@ -18,8 +8,8 @@ import plotly.express as px
 import plotly.graph_objects as go
 
 st.set_page_config(
-    page_title="Detección de Anomalías — Partners Operations",
-    page_icon="📊",
+    page_title="Partners Operations",
+    page_icon="",
     layout="wide",
 )
 
@@ -73,7 +63,7 @@ orders, partners, users, sectors = load_data()
 # ---------------------------------------------------------------------------
 # Sidebar — controles del modelo
 # ---------------------------------------------------------------------------
-st.sidebar.title("⚙️ Parámetros del motor")
+st.sidebar.title("Parámetros")
 st.sidebar.markdown(
     "Estos controles afectan el modelo en **tiempo real** — es la misma "
     "lógica estadística descrita en la propuesta técnica, no valores fijos."
@@ -96,26 +86,19 @@ pw, network_rate = compute_partner_week_table(orders, min_orders, alpha)
 st.sidebar.markdown("---")
 st.sidebar.markdown(
     f"**Tasa base de la red (todas las semanas):** {network_rate*100:.2f}%\n\n"
-    "Este es el punto de comparación contra el que se evalúa cada partner, "
+    "Este es el punto de comparación contra el que se evalúa cada socio, "
     "cada semana, con una prueba binomial de una cola."
 )
 
 # ---------------------------------------------------------------------------
 # Header
 # ---------------------------------------------------------------------------
-st.title("📊 Sistema de Detección de Anomalías — Partners Operations")
+st.title("Partners Operations")
 st.caption(
-    "Prueba de concepto funcional · PedidosYa República Dominicana · "
-    "Mismos datos del Business Case (20,000 órdenes, 4 semanas)"
+    "Prueba de concepto· "
+    ""
 )
 
-st.info(
-    "💡 Esta app corre el motor de detección descrito en la propuesta técnica "
-    "**en vivo**, sobre los datos reales del case. Cambia los parámetros del "
-    "panel izquierdo y observa cómo cambian las alertas — no son resultados "
-    "precalculados.",
-    icon="💡",
-)
 
 # ---------------------------------------------------------------------------
 # KPIs principales
@@ -136,14 +119,14 @@ st.markdown("---")
 # ---------------------------------------------------------------------------
 # Sección 1: Lista priorizada (la semana seleccionada)
 # ---------------------------------------------------------------------------
-st.subheader(f"🚨 Lista priorizada automática — Semana {selected_week}")
+st.subheader(f"Lista de prioridad {selected_week}")
 
 week_data = pw[pw["week"] == selected_week].dropna(subset=["z_score"]).copy()
 week_data = week_data.merge(partners[["partner_id", "partner_name", "cuisine_type", "partner_segment"]], on="partner_id", how="left")
 week_data = week_data.sort_values("z_score", ascending=False)
 
 if week_data.empty:
-    st.warning("Ningún partner alcanza el volumen mínimo configurado en esta semana. Reduce el umbral en el panel lateral.")
+    st.warning("Ningún socio alcanza el volumen mínimo configurado en esta semana.")
 else:
     display_cols = ["partner_id", "partner_name", "cuisine_type", "partner_segment", "orders", "inacc", "rate", "z_score", "p_value", "anomaly_flag"]
     show = week_data[display_cols].head(15).rename(columns={
