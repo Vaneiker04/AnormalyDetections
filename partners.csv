@@ -1,0 +1,121 @@
+partner_id,partner_name,city,sector,cuisine_type,partner_segment,pos_integration_flag,avg_prep_time_min,account_owner
+P0001,Partner 001,Santo Domingo,Naco,Mexican,Key Account,0,21.5,Ops Team D
+P0002,Partner 002,Santo Domingo,Villa Consuelo,Dominican,Key Account,1,21.9,Ops Team B
+P0003,Partner 003,Santo Domingo,Ensanche Ozama,Mexican,Long Tail,0,18.2,Ops Team B
+P0004,Partner 004,Santiago,La Trinitaria,Healthy,Mid Market,1,24.3,Ops Team B
+P0005,Partner 005,Santiago,Los Jardines,Asian,Long Tail,0,27.5,Ops Team B
+P0006,Partner 006,Santo Domingo,Villa Consuelo,Hamburgers,Mid Market,1,20.7,Ops Team C
+P0007,Partner 007,Santiago,Gurabo,Sushi,Key Account,0,20.6,Ops Team D
+P0008,Partner 008,Santo Domingo,Zona Colonial,Hamburgers,Long Tail,0,19.3,Ops Team C
+P0009,Partner 009,Santo Domingo,Piantini,Pizza,Long Tail,0,29.5,Ops Team D
+P0010,Partner 010,Santiago,Cerros de Gurabo,Pizza,Mid Market,0,25.5,Ops Team D
+P0011,Partner 011,Santo Domingo,Piantini,Asian,Key Account,0,27.1,Ops Team B
+P0012,Partner 012,Santo Domingo,Ensanche Ozama,Asian,Mid Market,1,28.6,Ops Team A
+P0013,Partner 013,Santiago,Centro de Santiago,Bowls,Key Account,1,17.1,Ops Team B
+P0014,Partner 014,Santiago,Villa Olga,Hamburgers,Mid Market,0,25.4,Ops Team D
+P0015,Partner 015,Santiago,Los Jardines,Hamburgers,Mid Market,1,25.2,Ops Team C
+P0016,Partner 016,Santo Domingo,Bella Vista,Hamburgers,Long Tail,1,20.2,Ops Team A
+P0017,Partner 017,Santiago,Cienfuegos,Mexican,Mid Market,1,29.8,Ops Team D
+P0018,Partner 018,Santo Domingo,Alma Rosa,Chicken,Long Tail,0,18.8,Ops Team A
+P0019,Partner 019,Santo Domingo,Ensanche Ozama,Pizza,Long Tail,0,26.4,Ops Team A
+P0020,Partner 020,Santiago,Los Jardines,Hamburgers,Key Account,1,24.0,Ops Team C
+P0021,Partner 021,Santiago,Centro de Santiago,Bowls,Mid Market,0,21.3,Ops Team D
+P0022,Partner 022,Santo Domingo,Los Prados,Healthy,Long Tail,0,19.9,Ops Team A
+P0023,Partner 023,Santiago,La Trinitaria,Sushi,Long Tail,0,21.5,Ops Team A
+P0024,Partner 024,Santiago,Villa Olga,Asian,Key Account,1,27.5,Ops Team A
+P0025,Partner 025,Santo Domingo,Alma Rosa,Pizza,Strategic,1,25.0,Ops Team A
+P0026,Partner 026,Santo Domingo,Piantini,Hamburgers,Strategic,1,25.9,Ops Team B
+P0027,Partner 027,Santo Domingo,Naco,Dominican,Strategic,1,26.7,Ops Team B
+P0028,Partner 028,Santo Domingo,Villa Consuelo,Pizza,Mid Market,1,30.7,Ops Team A
+P0029,Partner 029,Santo Domingo,Piantini,Cafe & Bakery,Key Account,0,19.5,Ops Team D
+P0030,Partner 030,Santo Domingo,Alma Rosa,Chicken,Long Tail,0,23.4,Ops Team D
+P0031,Partner 031,Santo Domingo,Naco,Chicken,Long Tail,0,26.9,Ops Team A
+P0032,Partner 032,Santiago,La Trinitaria,Sushi,Strategic,1,25.9,Ops Team D
+P0033,Partner 033,Santiago,Villa Olga,Cafe & Bakery,Strategic,0,20.5,Ops Team D
+P0034,Partner 034,Santo Domingo,Los Prados,Chicken,Long Tail,0,27.2,Ops Team A
+P0035,Partner 035,Santiago,Los Jardines,Pizza,Mid Market,0,20.6,Ops Team B
+P0036,Partner 036,Santo Domingo,Villa Consuelo,Hamburgers,Long Tail,0,18.6,Ops Team B
+P0037,Partner 037,Santiago,Los Jardines,Sushi,Long Tail,0,28.3,Ops Team C
+P0038,Partner 038,Santo Domingo,Alma Rosa,Healthy,Key Account,1,23.4,Ops Team A
+P0039,Partner 039,Santo Domingo,Piantini,Asian,Mid Market,0,23.2,Ops Team D
+P0040,Partner 040,Santiago,La Trinitaria,Pizza,Long Tail,0,29.9,Ops Team B
+P0041,Partner 041,Santo Domingo,Alma Rosa,Cafe & Bakery,Mid Market,0,25.1,Ops Team B
+P0042,Partner 042,Santiago,Centro de Santiago,Chicken,Mid Market,1,26.6,Ops Team D
+P0043,Partner 043,Santo Domingo,Bella Vista,Dominican,Mid Market,0,23.1,Ops Team A
+P0044,Partner 044,Santiago,Cienfuegos,Hamburgers,Long Tail,0,24.7,Ops Team B
+P0045,Partner 045,Santo Domingo,Villa Consuelo,Sushi,Mid Market,1,30.6,Ops Team A
+P0046,Partner 046,Santo Domingo,Alma Rosa,Dominican,Key Account,1,24.7,Ops Team B
+P0047,Partner 047,Santiago,Gurabo,Cafe & Bakery,Key Account,1,20.7,Ops Team B
+P0048,Partner 048,Santo Domingo,Los Prados,Dominican,Strategic,0,25.4,Ops Team D
+P0049,Partner 049,Santo Domingo,Gazcue,Dominican,Long Tail,0,21.8,Ops Team A
+P0050,Partner 050,Santiago,La Trinitaria,Dominican,Mid Market,0,25.5,Ops Team A
+P0051,Partner 051,Santo Domingo,Zona Colonial,Dominican,Mid Market,1,25.3,Ops Team B
+P0052,Partner 052,Santo Domingo,Ensanche Ozama,Dominican,Mid Market,0,23.9,Ops Team A
+P0053,Partner 053,Santo Domingo,Ensanche Ozama,Chicken,Long Tail,1,19.2,Ops Team A
+P0054,Partner 054,Santo Domingo,Los Prados,Hamburgers,Mid Market,0,21.0,Ops Team A
+P0055,Partner 055,Santo Domingo,Villa Consuelo,Chicken,Long Tail,0,24.6,Ops Team C
+P0056,Partner 056,Santiago,Gurabo,Dominican,Long Tail,0,26.0,Ops Team A
+P0057,Partner 057,Santiago,Los Jardines,Healthy,Long Tail,0,21.9,Ops Team A
+P0058,Partner 058,Santo Domingo,Naco,Healthy,Strategic,1,18.4,Ops Team C
+P0059,Partner 059,Santo Domingo,Villa Consuelo,Hamburgers,Long Tail,1,25.7,Ops Team D
+P0060,Partner 060,Santiago,Gurabo,Dominican,Long Tail,1,24.4,Ops Team D
+P0061,Partner 061,Santiago,Centro de Santiago,Bowls,Long Tail,0,18.1,Ops Team B
+P0062,Partner 062,Santiago,Pekin,Chicken,Long Tail,1,28.0,Ops Team A
+P0063,Partner 063,Santo Domingo,Ensanche Ozama,Bowls,Strategic,1,21.6,Ops Team A
+P0064,Partner 064,Santo Domingo,Alma Rosa,Cafe & Bakery,Long Tail,0,15.6,Ops Team D
+P0065,Partner 065,Santo Domingo,Alma Rosa,Pizza,Mid Market,1,23.9,Ops Team A
+P0066,Partner 066,Santo Domingo,Gazcue,Pizza,Mid Market,0,24.6,Ops Team D
+P0067,Partner 067,Santo Domingo,Piantini,Healthy,Mid Market,1,16.0,Ops Team D
+P0068,Partner 068,Santiago,Gurabo,Hamburgers,Long Tail,0,22.3,Ops Team C
+P0069,Partner 069,Santiago,Gurabo,Asian,Long Tail,0,23.2,Ops Team A
+P0070,Partner 070,Santo Domingo,Villa Mella,Bowls,Long Tail,0,21.5,Ops Team C
+P0071,Partner 071,Santo Domingo,Piantini,Healthy,Mid Market,1,23.5,Ops Team B
+P0072,Partner 072,Santo Domingo,Alma Rosa,Cafe & Bakery,Strategic,1,15.7,Ops Team C
+P0073,Partner 073,Santiago,Villa Olga,Hamburgers,Long Tail,1,28.2,Ops Team A
+P0074,Partner 074,Santo Domingo,Gazcue,Chicken,Long Tail,0,22.4,Ops Team D
+P0075,Partner 075,Santiago,Los Jardines,Sushi,Mid Market,1,21.8,Ops Team A
+P0076,Partner 076,Santiago,Villa Olga,Chicken,Mid Market,0,27.5,Ops Team B
+P0077,Partner 077,Santiago,Centro de Santiago,Sushi,Key Account,1,25.7,Ops Team D
+P0078,Partner 078,Santo Domingo,Villa Consuelo,Mexican,Key Account,1,26.8,Ops Team B
+P0079,Partner 079,Santiago,Cienfuegos,Asian,Long Tail,1,26.2,Ops Team B
+P0080,Partner 080,Santo Domingo,Gazcue,Hamburgers,Long Tail,0,22.0,Ops Team B
+P0081,Partner 081,Santiago,Gurabo,Cafe & Bakery,Long Tail,0,20.1,Ops Team A
+P0082,Partner 082,Santo Domingo,Naco,Bowls,Key Account,1,19.6,Ops Team D
+P0083,Partner 083,Santo Domingo,Alma Rosa,Hamburgers,Key Account,1,22.3,Ops Team B
+P0084,Partner 084,Santiago,Centro de Santiago,Mexican,Long Tail,0,21.6,Ops Team D
+P0085,Partner 085,Santiago,Gurabo,Cafe & Bakery,Long Tail,1,18.7,Ops Team A
+P0086,Partner 086,Santo Domingo,Naco,Hamburgers,Long Tail,0,17.7,Ops Team B
+P0087,Partner 087,Santiago,Pekin,Asian,Strategic,1,23.7,Ops Team C
+P0088,Partner 088,Santo Domingo,Alma Rosa,Sushi,Strategic,0,28.2,Ops Team B
+P0089,Partner 089,Santo Domingo,Piantini,Sushi,Mid Market,0,27.1,Ops Team C
+P0090,Partner 090,Santiago,Cienfuegos,Healthy,Long Tail,0,19.0,Ops Team B
+P0091,Partner 091,Santiago,Cerros de Gurabo,Sushi,Mid Market,0,27.2,Ops Team D
+P0092,Partner 092,Santo Domingo,Los Prados,Chicken,Key Account,1,26.3,Ops Team A
+P0093,Partner 093,Santo Domingo,Naco,Healthy,Long Tail,0,19.1,Ops Team B
+P0094,Partner 094,Santiago,Villa Olga,Cafe & Bakery,Mid Market,0,13.1,Ops Team C
+P0095,Partner 095,Santiago,Gurabo,Pizza,Strategic,0,20.8,Ops Team A
+P0096,Partner 096,Santiago,Cienfuegos,Bowls,Mid Market,0,21.6,Ops Team A
+P0097,Partner 097,Santiago,Los Jardines,Hamburgers,Key Account,1,23.0,Ops Team D
+P0098,Partner 098,Santo Domingo,Naco,Sushi,Long Tail,1,27.3,Ops Team B
+P0099,Partner 099,Santiago,Cerros de Gurabo,Sushi,Key Account,1,23.8,Ops Team B
+P0100,Partner 100,Santiago,Gurabo,Pizza,Mid Market,1,27.8,Ops Team A
+P0101,Partner 101,Santo Domingo,Zona Colonial,Healthy,Long Tail,0,20.1,Ops Team D
+P0102,Partner 102,Santo Domingo,Alma Rosa,Asian,Long Tail,1,24.8,Ops Team C
+P0103,Partner 103,Santo Domingo,Villa Mella,Healthy,Mid Market,0,26.2,Ops Team C
+P0104,Partner 104,Santo Domingo,Bella Vista,Dominican,Long Tail,0,26.0,Ops Team C
+P0105,Partner 105,Santiago,La Trinitaria,Hamburgers,Mid Market,1,17.7,Ops Team D
+P0106,Partner 106,Santo Domingo,Bella Vista,Chicken,Long Tail,0,26.1,Ops Team D
+P0107,Partner 107,Santo Domingo,Alma Rosa,Mexican,Key Account,0,22.5,Ops Team B
+P0108,Partner 108,Santiago,Centro de Santiago,Pizza,Mid Market,1,21.5,Ops Team D
+P0109,Partner 109,Santiago,Cerros de Gurabo,Asian,Mid Market,1,24.1,Ops Team D
+P0110,Partner 110,Santo Domingo,Gazcue,Sushi,Key Account,0,20.2,Ops Team C
+P0111,Partner 111,Santiago,La Trinitaria,Mexican,Mid Market,0,23.3,Ops Team C
+P0112,Partner 112,Santiago,Pekin,Asian,Mid Market,0,22.2,Ops Team D
+P0113,Partner 113,Santiago,Villa Olga,Cafe & Bakery,Key Account,1,17.3,Ops Team D
+P0114,Partner 114,Santiago,Cerros de Gurabo,Hamburgers,Mid Market,1,21.7,Ops Team C
+P0115,Partner 115,Santo Domingo,Villa Mella,Bowls,Mid Market,1,16.5,Ops Team C
+P0116,Partner 116,Santiago,Gurabo,Healthy,Strategic,1,15.8,Ops Team A
+P0117,Partner 117,Santo Domingo,Los Prados,Hamburgers,Long Tail,0,23.3,Ops Team C
+P0118,Partner 118,Santo Domingo,Ensanche Ozama,Chicken,Mid Market,1,24.1,Ops Team D
+P0119,Partner 119,Santiago,Cerros de Gurabo,Healthy,Mid Market,0,19.5,Ops Team B
+P0120,Partner 120,Santiago,Centro de Santiago,Chicken,Mid Market,0,18.0,Ops Team D
